@@ -1,0 +1,101 @@
+{
+  "name": "inpspy",
+  "version": "1.0.0",
+  "description": "Find what makes clicks slow. A development overlay for INP (Interaction to Next Paint) that shows, for every slow click, tap or key press, the element, the input delay / processing / presentation split and the scripts that ran (Long Animation Frames). Plain JS, React and Next.js. Zero dependencies.",
+  "keywords": [
+    "inp",
+    "interaction-to-next-paint",
+    "core-web-vitals",
+    "web-vitals",
+    "performance",
+    "web-performance",
+    "responsiveness",
+    "event-timing",
+    "long-animation-frames",
+    "loaf",
+    "long-tasks",
+    "slow-interactions",
+    "third-party-scripts",
+    "devtools",
+    "overlay",
+    "debugging",
+    "profiling",
+    "react",
+    "nextjs",
+    "vite",
+    "lighthouse"
+  ],
+  "license": "MIT",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "funding": "https://github.com/ckgiri/inpspy?sponsor=1",
+  "homepage": "https://github.com/ckgiri/inpspy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/inpspy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/inpspy/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./react": {
+      "import": {
+        "types": "./dist/react.d.ts",
+        "default": "./dist/react.js"
+      },
+      "require": {
+        "types": "./dist/react.d.cts",
+        "default": "./dist/react.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^25.19.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}
