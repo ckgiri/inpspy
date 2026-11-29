@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Simpler README: 3-step quick start, a "what it means / how to fix it" table for the three phases, collapsible recipes and a plain options table. No code changes.
+
 ## 1.0.0
 
 First release.

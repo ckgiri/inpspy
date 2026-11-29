@@ -1,6 +1,6 @@
 {
   "name": "inpspy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find what makes clicks slow. A development overlay for INP (Interaction to Next Paint) that shows, for every slow click, tap or key press, the element, the input delay / processing / presentation split and the scripts that ran (Long Animation Frames). Plain JS, React and Next.js. Zero dependencies.",
   "keywords": [
     "inp",
